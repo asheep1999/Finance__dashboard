@@ -1,0 +1,5 @@
+com\finance\dashboard\controller\DashboardControllerTest.class
+com\finance\dashboard\util\TestTokenHelper.class
+com\finance\dashboard\controller\AuthControllerTest.class
+com\finance\dashboard\controller\FinancialRecordControllerTest.class
+com\finance\dashboard\service\UserServiceTest.class
